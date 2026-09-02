@@ -87,8 +87,6 @@
   </tr>
 </table>
 
-录屏可通过 [`scripts/record-sample-demos.sh`](scripts/record-sample-demos.sh) 重新生成。
-
 ## Markdown 支持
 
 ### 已支持
