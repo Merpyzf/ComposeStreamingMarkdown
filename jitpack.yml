@@ -1,0 +1,8 @@
+jdk:
+  - openjdk21
+
+before_install:
+  - sdkmanager --channel=3 "platforms;android-37.0"
+
+install:
+  - ./gradlew --no-daemon :markdown-core:publishToMavenLocal :markdown-parser-extensions:publishToMavenLocal :markdown-parser-jetbrains:publishToMavenLocal :markdown-parser-commonmark:publishToMavenLocal :markdown-compose:publishToMavenLocal :markdown-image-coil:publishToMavenLocal :markdown-math-katex:publishToMavenLocal

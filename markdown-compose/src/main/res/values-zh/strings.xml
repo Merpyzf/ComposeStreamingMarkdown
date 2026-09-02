@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="markdown_image_view_action">查看图片</string>
+    <string name="markdown_image_retry_action">重试图片</string>
+    <string name="markdown_select_more_text_action">选择更多文本</string>
+</resources>

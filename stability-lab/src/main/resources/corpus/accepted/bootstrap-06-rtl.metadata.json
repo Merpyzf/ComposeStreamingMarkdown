@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-06-rtl",
+  "sourceSha256": "4e511b77434d79ab98474b7d0850072635f45d38f29eb6eaabc39f76c53be1cf",
+  "tags": ["CommonMark", "Rtl", "Unicode", "LooseList", "Quote", "Link"],
+  "validity": "Valid",
+  "origin": "CuratedBootstrap"
+}

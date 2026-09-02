@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-08-math",
+  "sourceSha256": "342476f9f0e33bcce3a14c9541e4a11518d9fcf8db8643141a984e8600163c89",
+  "tags": ["Math", "Unicode", "Cjk", "Ambiguous"],
+  "validity": "Mixed",
+  "origin": "CuratedBootstrap"
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity
+            android:name=".benchmark.BenchmarkActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ComposeStreamingMarkdown" />
+        <activity
+            android:name=".benchmark.MotionBenchmarkActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ComposeStreamingMarkdown" />
+        <activity
+            android:name=".benchmark.TextRenderingBenchmarkActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ComposeStreamingMarkdown" />
+        <activity
+            android:name=".benchmark.LongTailBenchmarkActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ComposeStreamingMarkdown" />
+        <activity
+            android:name=".benchmark.TextSelectionBenchmarkActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ComposeStreamingMarkdown" />
+        <activity
+            android:name=".benchmark.StabilityReplayActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ComposeStreamingMarkdown" />
+    </application>
+</manifest>

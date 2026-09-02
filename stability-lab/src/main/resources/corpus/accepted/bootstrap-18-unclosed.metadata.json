@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-18-unclosed",
+  "sourceSha256": "39e2bea106487e62bde539b4ab21c60259edc987e516c37f05a62a327d9d1b55",
+  "tags": ["InvalidSyntax", "Ambiguous", "DenseInline", "Link", "Image", "Math"],
+  "validity": "IntentionallyMalformed",
+  "origin": "CuratedBootstrap"
+}

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Compose 流式 Markdown</string>
+    <string name="sample_catalog_eyebrow">开源项目 · ANDROID</string>
+    <string name="sample_catalog_title">Compose 流式 Markdown</string>
+    <string name="sample_catalog_intro">一组克制而完整的演示：静态文本与持续增长的 Markdown 共用同一套会话和文档渲染链路。</string>
+    <string name="sample_category_featured">精选</string>
+    <string name="sample_category_markdown">MARKDOWN</string>
+    <string name="sample_category_long_documents">长内容</string>
+
+    <string name="demo_streaming_title">流式基础</string>
+    <string name="demo_streaming_summary">追加、快照替换、完成、文本渐显与连续跟随。</string>
+    <string name="demo_typography_title">排版与主题</string>
+    <string name="demo_typography_summary">标题、段落、行内强调、链接、换行与分割线。</string>
+    <string name="demo_compatibility_title">兼容与回退</string>
+    <string name="demo_compatibility_summary">Unicode、中文、RTL、不完整语法与可预测的可读回退。</string>
+    <string name="demo_lists_title">列表与引用</string>
+    <string name="demo_lists_summary">有序、无序、嵌套、任务与宽松列表，以及嵌套引用。</string>
+    <string name="demo_code_title">代码块</string>
+    <string name="demo_code_summary">行内代码、围栏与缩进代码块、语言标签和复制操作。</string>
+    <string name="demo_tables_title">表格</string>
+    <string name="demo_tables_summary">对齐、转义竖线、行内代码、多语言单元格与横向溢出。</string>
+    <string name="demo_math_title">数学公式</string>
+    <string name="demo_math_summary">常见美元符号和方括号定界符中的行内与块级公式。</string>
+    <string name="demo_images_title">图片</string>
+    <string name="demo_images_summary">允许的远程内容、被拦截请求、加载状态与可读回退。</string>
+    <string name="demo_selection_title">选择与复制</string>
+    <string name="demo_selection_summary">长按选择文本区域，以及代码和表格的复制操作。</string>
+    <string name="demo_long_plain_title">简单长内容</string>
+    <string name="demo_long_plain_summary">约 5 万字符的多语言阅读样本，以标题和普通段落为主。</string>
+    <string name="demo_long_rich_title">复杂长内容</string>
+    <string name="demo_long_rich_summary">约 1.2 万字符，混合列表、表格、代码、公式与图片。</string>
+
+    <string name="sample_back">返回</string>
+    <string name="sample_options">播放选项</string>
+    <string name="sample_character_count">%,d 字符</string>
+    <string name="sample_play">播放</string>
+    <string name="sample_pause">暂停</string>
+    <string name="sample_replay">重新播放</string>
+    <string name="sample_return_to_latest">回到最新内容</string>
+    <string name="sample_mode">模式</string>
+    <string name="sample_mode_static">静态</string>
+    <string name="sample_mode_streaming">流式</string>
+    <string name="sample_playback_settings">播放设置</string>
+    <string name="sample_speed">速度</string>
+    <string name="sample_speed_slow">慢速 · 160 毫秒</string>
+    <string name="sample_speed_normal">标准 · 48 毫秒</string>
+    <string name="sample_speed_fast">快速 · 12 毫秒</string>
+    <string name="sample_reveal">文本渐显</string>
+    <string name="sample_follow">连续跟随</string>
+    <string name="sample_scroll_motion">滚动动效</string>
+    <string name="sample_done">完成</string>
+    <string name="sample_state_ready">准备就绪</string>
+    <string name="sample_state_playing">正在播放</string>
+    <string name="sample_state_paused">已暂停</string>
+    <string name="sample_state_complete">已完成</string>
+</resources>

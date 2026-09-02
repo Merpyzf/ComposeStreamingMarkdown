@@ -1,0 +1,5 @@
+# Long-token layout
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+https://example.com/this/is/a/very/long/path/without/convenient/break/opportunities?q=abcdefghijklmnopqrstuvwxyz0123456789

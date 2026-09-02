@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-02-fence-ambiguity",
+  "sourceSha256": "7a8d3c9ae89f917f691fde9f74772a574fcf0a62d5dd09798c2b96e23360f466",
+  "tags": ["CommonMark", "Fence", "StructureRewrite", "Code"],
+  "validity": "Valid",
+  "origin": "CuratedBootstrap"
+}

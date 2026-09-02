@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-15-deep-quote",
+  "sourceSha256": "2f0d4a072f5f34908be6584118f2ae3d97b9c5ed806e0ad4b5137a44ee43c915",
+  "tags": ["CommonMark", "DeepNesting", "Quote", "LooseList"],
+  "validity": "Valid",
+  "origin": "CuratedBootstrap"
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <link rel="stylesheet" href="katex.min.css">
+  <script src="katex.min.js"></script>
+  <style>
+    html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+    #root { display: inline-block; white-space: nowrap; transform-origin: top left; }
+  </style>
+</head>
+<body>
+<span id="root"></span>
+<script>
+  'use strict';
+  window.csmReady = true;
+  window.csmResult = null;
+  window.csmRender = async function (request) {
+    const root = document.getElementById('root');
+    const deviceScale = window.devicePixelRatio || 1;
+    root.textContent = '';
+    // The public contract uses Android physical pixels while DOM geometry uses CSS pixels.
+    root.style.fontSize = (request.textSizePx / deviceScale) + 'px';
+    root.style.color = request.color;
+    katex.render(request.latex, root, {
+      displayMode: request.displayMode,
+      output: 'htmlAndMathml',
+      throwOnError: true,
+      trust: false,
+      strict: 'error',
+      maxExpand: 1000,
+      maxSize: 10,
+      globalGroup: false
+    });
+    const baselineMarker = document.createElement('span');
+    baselineMarker.setAttribute('aria-hidden', 'true');
+    baselineMarker.style.cssText =
+      'display:inline-block;width:0;height:0;margin:0;padding:0;border:0;vertical-align:baseline;';
+    root.appendChild(baselineMarker);
+    if (document.fonts && document.fonts.ready) await document.fonts.ready;
+    // Fonts are already resolved and KaTeX mutates the DOM synchronously. One browser frame
+    // commits those changes; Android waits one more display interval after installing the final
+    // physical capture size.
+    await new Promise(resolve => requestAnimationFrame(resolve));
+    const rect = root.getBoundingClientRect();
+    const markerRect = baselineMarker.getBoundingClientRect();
+    const height = Math.max(1, Math.ceil(rect.height * deviceScale));
+    const measuredBaseline = Math.round((markerRect.top - rect.top) * deviceScale);
+    return {
+      ok: true,
+      width: Math.max(1, Math.ceil(rect.width * deviceScale)),
+      height: height,
+      baseline: Math.max(0, Math.min(height, measuredBaseline))
+    };
+  };
+</script>
+</body>
+</html>

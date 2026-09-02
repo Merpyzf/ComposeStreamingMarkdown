@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-10-cross-nested",
+  "sourceSha256": "cb5fdc3119b3ddd0eaaa5f8c2e48e95b2eac37f10264752c17212f35878faa91",
+  "tags": ["Gfm", "CrossNested", "Quote", "LooseList", "Table", "Math", "Image"],
+  "validity": "Valid",
+  "origin": "CuratedBootstrap"
+}

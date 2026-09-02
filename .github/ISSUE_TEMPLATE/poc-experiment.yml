@@ -1,0 +1,85 @@
+name: Migration PoC
+description: Define a falsifiable experiment before selecting a risky technical approach.
+title: "[POC] "
+labels:
+  - migration
+  - type:poc
+body:
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Stage
+      options:
+        - S1 — High-risk technical validation
+        - S2 — Core architecture
+        - S3 — Phase-one end-to-end capability
+        - S4 — Hardening and acceptance
+        - S5 — Rolling capability expansion
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Falsifiable hypothesis
+      description: State what evidence would prove this hypothesis wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: candidates
+    attributes:
+      label: Candidates
+      description: List every implementation or library being compared, including the baseline.
+    validations:
+      required: true
+  - type: textarea
+    id: corpus
+    attributes:
+      label: Corpus and scenarios
+      description: Define fixtures, content sizes, chunk patterns, edge cases, and Swift references.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Define devices, API levels, build type, toolchain, and repeat count.
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Metrics and thresholds
+      description: Declare measurable pass, fail, and selection thresholds before running the experiment.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method
+      description: Explain how the experiment will be run and how bias or warm-up effects are controlled.
+    validations:
+      required: true
+  - type: textarea
+    id: outputs
+    attributes:
+      label: Required outputs
+      description: Link the expected report path and ADR that will consume the result.
+    validations:
+      required: true
+  - type: input
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Link blockers, or enter None.
+      placeholder: "None or #123"
+    validations:
+      required: true
+  - type: checkboxes
+    id: preregistration
+    attributes:
+      label: Pre-registration
+      options:
+        - label: Metrics and decision thresholds are written before collecting results.
+          required: true
+        - label: The experiment changes no production API unless a separate implementation issue is approved.
+          required: true

@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-14-long-word",
+  "sourceSha256": "5f1f2926bd7af2bf46d1ceac482ff703d05782982a2cda2c650690a98e33cad2",
+  "tags": ["CommonMark", "LongLine", "Link"],
+  "validity": "Valid",
+  "origin": "CuratedBootstrap"
+}

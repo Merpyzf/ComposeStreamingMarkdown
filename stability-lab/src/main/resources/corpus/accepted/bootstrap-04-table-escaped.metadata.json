@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-04-table-escaped",
+  "sourceSha256": "3e618bbbb5aa63806d7bf14a4cc1a872fa028c11d9f7f2e3827468b13e68875f",
+  "tags": ["Gfm", "Table", "Cjk", "Rtl", "Emoji", "StructureRewrite"],
+  "validity": "Valid",
+  "origin": "CuratedBootstrap"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-19-emoji-combining",
+  "sourceSha256": "a4f9e27bbd925d762060e3ea9ca795ba5af0e71797dc376495cd374453ccaf4d",
+  "tags": ["CommonMark", "Unicode", "Combining", "Emoji", "Link"],
+  "validity": "Valid",
+  "origin": "CuratedBootstrap"
+}

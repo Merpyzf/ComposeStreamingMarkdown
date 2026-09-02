@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-16-tilde-fence",
+  "sourceSha256": "c12dfd18bc23879802d56b5f0010315350cb13650c0f80718285e6b0e4c38569",
+  "tags": ["CommonMark", "Fence", "Code", "StructureRewrite"],
+  "validity": "Valid",
+  "origin": "CuratedBootstrap"
+}

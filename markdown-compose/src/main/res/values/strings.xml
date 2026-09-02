@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="markdown_image_view_action">View image</string>
+    <string name="markdown_image_retry_action">Retry image</string>
+    <string name="markdown_select_more_text_action">Select more text</string>
+</resources>

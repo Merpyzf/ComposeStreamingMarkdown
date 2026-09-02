@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-01-core-commonmark",
+  "sourceSha256": "cd289e0e52583593cb40577be03311cc2776dc74d20ee5d974d6c27426eec66f",
+  "tags": ["Gfm", "DenseInline", "Link", "LooseList", "Quote"],
+  "validity": "Valid",
+  "origin": "CuratedBootstrap"
+}

@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Compose Streaming Markdown</string>
+    <string name="sample_catalog_eyebrow">OPEN SOURCE · ANDROID</string>
+    <string name="sample_catalog_title">Compose Streaming Markdown</string>
+    <string name="sample_catalog_intro">A focused catalogue for static and continuously growing Markdown, rendered through the same session and document pipeline.</string>
+    <string name="sample_category_featured">FEATURED</string>
+    <string name="sample_category_markdown">MARKDOWN</string>
+    <string name="sample_category_long_documents">LONG DOCUMENTS</string>
+
+    <string name="demo_streaming_title">Streaming fundamentals</string>
+    <string name="demo_streaming_summary">Append, snapshot replacement, completion, reveal and continuous follow.</string>
+    <string name="demo_typography_title">Typography &amp; theme</string>
+    <string name="demo_typography_summary">Headings, paragraphs, inline emphasis, links, breaks and dividers.</string>
+    <string name="demo_compatibility_title">Compatibility</string>
+    <string name="demo_compatibility_summary">Unicode, CJK, RTL, incomplete syntax and predictable readable fallback.</string>
+    <string name="demo_lists_title">Lists &amp; quotes</string>
+    <string name="demo_lists_summary">Ordered, unordered, nested, task and loose lists with nested block quotes.</string>
+    <string name="demo_code_title">Code blocks</string>
+    <string name="demo_code_summary">Inline code, fenced and indented blocks, language labels and copy actions.</string>
+    <string name="demo_tables_title">Tables</string>
+    <string name="demo_tables_summary">Alignment, escaped pipes, inline code, multilingual cells and horizontal overflow.</string>
+    <string name="demo_math_title">Math</string>
+    <string name="demo_math_summary">Inline and display formulas using common dollar and bracket delimiters.</string>
+    <string name="demo_images_title">Images</string>
+    <string name="demo_images_summary">Allowed remote content, blocked requests, loading states and readable fallback.</string>
+    <string name="demo_selection_title">Selection &amp; copy</string>
+    <string name="demo_selection_summary">Long-press selection across text regions plus code and table copy actions.</string>
+    <string name="demo_long_plain_title">Long plain document</string>
+    <string name="demo_long_plain_summary">A multilingual 50K-character reading sample made from paragraphs and headings.</string>
+    <string name="demo_long_rich_title">Long rich document</string>
+    <string name="demo_long_rich_summary">A 12K-character kitchen sink with mixed blocks, tables, code, math and media.</string>
+
+    <string name="sample_back">Back</string>
+    <string name="sample_options">Playback options</string>
+    <string name="sample_character_count">%,d characters</string>
+    <string name="sample_play">Play</string>
+    <string name="sample_pause">Pause</string>
+    <string name="sample_replay">Replay</string>
+    <string name="sample_return_to_latest">Return to latest</string>
+    <string name="sample_mode">MODE</string>
+    <string name="sample_mode_static">Static</string>
+    <string name="sample_mode_streaming">Streaming</string>
+    <string name="sample_playback_settings">Playback</string>
+    <string name="sample_speed">SPEED</string>
+    <string name="sample_speed_slow">Slow · 160 ms</string>
+    <string name="sample_speed_normal">Normal · 48 ms</string>
+    <string name="sample_speed_fast">Fast · 12 ms</string>
+    <string name="sample_reveal">Text reveal</string>
+    <string name="sample_follow">Continuous follow</string>
+    <string name="sample_scroll_motion">Scroll motion</string>
+    <string name="sample_done">Done</string>
+    <string name="sample_state_ready">Ready</string>
+    <string name="sample_state_playing">Playing</string>
+    <string name="sample_state_paused">Paused</string>
+    <string name="sample_state_complete">Complete</string>
+</resources>

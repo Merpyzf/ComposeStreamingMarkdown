@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-17-malformed-table",
+  "sourceSha256": "1c89c56ca35427570a4c8e6257e2339b4afccd969ee6258bc8c32fcf362e3c13",
+  "tags": ["Gfm", "Table", "InvalidSyntax", "StructureRewrite"],
+  "validity": "IntentionallyMalformed",
+  "origin": "CuratedBootstrap"
+}

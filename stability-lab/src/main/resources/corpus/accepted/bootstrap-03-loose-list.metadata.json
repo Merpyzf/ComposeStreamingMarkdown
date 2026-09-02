@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-03-loose-list",
+  "sourceSha256": "cc01f051a26ab49db55e813dcfeee1579d9a2c0c9e517edbd68ee41f44b4efdf",
+  "tags": ["CommonMark", "LooseList", "CrossNested", "Fence", "Quote", "StructureRewrite"],
+  "validity": "Valid",
+  "origin": "CuratedBootstrap"
+}

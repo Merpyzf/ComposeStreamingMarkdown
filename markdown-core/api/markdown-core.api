@@ -1,0 +1,1482 @@
+public abstract interface class com/zhijian/composestreamingmarkdown/core/BlockChange {
+	public abstract fun getBlockId-SkuQhNY ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/BlockChange$AppendedText : com/zhijian/composestreamingmarkdown/core/BlockChange {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;)Lcom/zhijian/composestreamingmarkdown/core/BlockChange$AppendedText;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/BlockChange$AppendedText;Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/BlockChange$AppendedText;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAppendedRange ()Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;
+	public fun getBlockId-SkuQhNY ()Ljava/lang/String;
+	public final fun getCurrent ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public final fun getPrevious ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/BlockChange$Inserted : com/zhijian/composestreamingmarkdown/core/BlockChange {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;)Lcom/zhijian/composestreamingmarkdown/core/BlockChange$Inserted;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/BlockChange$Inserted;Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/BlockChange$Inserted;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getBlockId-SkuQhNY ()Ljava/lang/String;
+	public final fun getCurrent ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/BlockChange$Removed : com/zhijian/composestreamingmarkdown/core/BlockChange {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;)Lcom/zhijian/composestreamingmarkdown/core/BlockChange$Removed;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/BlockChange$Removed;Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/BlockChange$Removed;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getBlockId-SkuQhNY ()Ljava/lang/String;
+	public final fun getPrevious ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/BlockChange$Replaced : com/zhijian/composestreamingmarkdown/core/BlockChange {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;)Lcom/zhijian/composestreamingmarkdown/core/BlockChange$Replaced;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/BlockChange$Replaced;Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/BlockChange$Replaced;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getBlockId-SkuQhNY ()Ljava/lang/String;
+	public final fun getCurrent ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public final fun getPrevious ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public final fun getReason ()Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/BlockChange$Unchanged : com/zhijian/composestreamingmarkdown/core/BlockChange {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;)Lcom/zhijian/composestreamingmarkdown/core/BlockChange$Unchanged;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/BlockChange$Unchanged;Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/BlockChange$Unchanged;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBlock ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun getBlockId-SkuQhNY ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/BlockId {
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/BlockId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/BlockQuoteBlock : com/zhijian/composestreamingmarkdown/core/MarkdownBlock {
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component3 ()Lkotlinx/collections/immutable/PersistentList;
+	public final fun component4 ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public final fun component5 ()J
+	public final fun copy-10dMWGo (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;J)Lcom/zhijian/composestreamingmarkdown/core/BlockQuoteBlock;
+	public static synthetic fun copy-10dMWGo$default (Lcom/zhijian/composestreamingmarkdown/core/BlockQuoteBlock;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/BlockQuoteBlock;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public fun getConfidence ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public fun getContentVersion ()J
+	public fun getId-SkuQhNY ()Ljava/lang/String;
+	public fun getRenderedText ()Ljava/lang/String;
+	public fun getSemanticText ()Ljava/lang/String;
+	public fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getSupportsBlockEnter ()Z
+	public fun getSupportsRangeReveal ()Z
+	public fun getType-wu9sCy4 ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+	public fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/BlockQuoteBlock;
+	public synthetic fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/BlockQuoteBlock;
+	public synthetic fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/CodeBlock : com/zhijian/composestreamingmarkdown/core/MarkdownBlock {
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Ljava/lang/String;ZLcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Ljava/lang/String;ZLcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6 ()Z
+	public final fun component7 ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public final fun component8 ()J
+	public final fun copy-xmjh2SA (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Ljava/lang/String;ZLcom/zhijian/composestreamingmarkdown/core/ParseConfidence;J)Lcom/zhijian/composestreamingmarkdown/core/CodeBlock;
+	public static synthetic fun copy-xmjh2SA$default (Lcom/zhijian/composestreamingmarkdown/core/CodeBlock;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Ljava/lang/String;ZLcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/CodeBlock;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public final fun getCode ()Ljava/lang/String;
+	public final fun getCodeSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getConfidence ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public fun getContentVersion ()J
+	public fun getId-SkuQhNY ()Ljava/lang/String;
+	public final fun getLanguage ()Ljava/lang/String;
+	public fun getRenderedText ()Ljava/lang/String;
+	public fun getSemanticText ()Ljava/lang/String;
+	public fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getSupportsBlockEnter ()Z
+	public fun getSupportsRangeReveal ()Z
+	public fun getType-wu9sCy4 ()Ljava/lang/String;
+	public fun hashCode ()I
+	public final fun isFenced ()Z
+	public fun toString ()Ljava/lang/String;
+	public fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/CodeBlock;
+	public synthetic fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/DocumentDiff {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Ljava/util/List;)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;
+	public final fun component4 ()Ljava/util/List;
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Ljava/util/List;)Lcom/zhijian/composestreamingmarkdown/core/DocumentDiff;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/DocumentDiff;Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Ljava/util/List;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/DocumentDiff;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getChanges ()Ljava/util/List;
+	public final fun getDocument ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;
+	public final fun getParsed ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;
+	public final fun getPrevious ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/DocumentDiffer {
+	public fun <init> ()V
+	public fun <init> (Ljava/util/Locale;)V
+	public synthetic fun <init> (Ljava/util/Locale;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun diff (Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;)Lcom/zhijian/composestreamingmarkdown/core/DocumentDiff;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/HeadingBlock : com/zhijian/composestreamingmarkdown/core/InlineTextBlock {
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;ILcom/zhijian/composestreamingmarkdown/core/InlineContent;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;ILcom/zhijian/composestreamingmarkdown/core/InlineContent;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component3 ()I
+	public final fun component4 ()Lcom/zhijian/composestreamingmarkdown/core/InlineContent;
+	public final fun component5 ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public final fun component6 ()J
+	public final fun copy-UVxuDI0 (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;ILcom/zhijian/composestreamingmarkdown/core/InlineContent;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;J)Lcom/zhijian/composestreamingmarkdown/core/HeadingBlock;
+	public static synthetic fun copy-UVxuDI0$default (Lcom/zhijian/composestreamingmarkdown/core/HeadingBlock;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;ILcom/zhijian/composestreamingmarkdown/core/InlineContent;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/HeadingBlock;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public fun getConfidence ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public fun getContent ()Lcom/zhijian/composestreamingmarkdown/core/InlineContent;
+	public fun getContentVersion ()J
+	public fun getId-SkuQhNY ()Ljava/lang/String;
+	public final fun getLevel ()I
+	public fun getRenderedText ()Ljava/lang/String;
+	public fun getSemanticText ()Ljava/lang/String;
+	public fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getSupportsBlockEnter ()Z
+	public fun getSupportsRangeReveal ()Z
+	public fun getType-wu9sCy4 ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+	public fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/HeadingBlock;
+	public synthetic fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/ImageBlock : com/zhijian/composestreamingmarkdown/core/MarkdownBlock {
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/MarkdownImage;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/MarkdownImage;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownImage;
+	public final fun component4 ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public final fun component5 ()J
+	public final fun copy-10dMWGo (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/MarkdownImage;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;J)Lcom/zhijian/composestreamingmarkdown/core/ImageBlock;
+	public static synthetic fun copy-10dMWGo$default (Lcom/zhijian/composestreamingmarkdown/core/ImageBlock;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/MarkdownImage;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/ImageBlock;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public fun getConfidence ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public fun getContentVersion ()J
+	public fun getId-SkuQhNY ()Ljava/lang/String;
+	public final fun getImage ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownImage;
+	public fun getRenderedText ()Ljava/lang/String;
+	public fun getSemanticText ()Ljava/lang/String;
+	public fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getSupportsBlockEnter ()Z
+	public fun getSupportsRangeReveal ()Z
+	public fun getType-wu9sCy4 ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+	public fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/ImageBlock;
+	public synthetic fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/InlineContent {
+	public static final field Companion Lcom/zhijian/composestreamingmarkdown/core/InlineContent$Companion;
+	public synthetic fun <init> (Lkotlinx/collections/immutable/PersistentList;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lkotlinx/collections/immutable/PersistentList;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getNodes ()Lkotlinx/collections/immutable/PersistentList;
+	public final fun getRenderedText ()Ljava/lang/String;
+	public final fun getSemanticText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/InlineContent$Companion {
+	public final fun of (Ljava/lang/Iterable;)Lcom/zhijian/composestreamingmarkdown/core/InlineContent;
+	public final fun plain (Ljava/lang/String;ILcom/zhijian/composestreamingmarkdown/core/InlineStyleSet;Lcom/zhijian/composestreamingmarkdown/core/InlineKind;)Lcom/zhijian/composestreamingmarkdown/core/InlineContent;
+	public static synthetic fun plain$default (Lcom/zhijian/composestreamingmarkdown/core/InlineContent$Companion;Ljava/lang/String;ILcom/zhijian/composestreamingmarkdown/core/InlineStyleSet;Lcom/zhijian/composestreamingmarkdown/core/InlineKind;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/InlineContent;
+}
+
+public abstract interface class com/zhijian/composestreamingmarkdown/core/InlineEmbeddedContent {
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/InlineEmbeddedContent$Math : com/zhijian/composestreamingmarkdown/core/InlineEmbeddedContent {
+	public fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;
+	public final fun copy (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;)Lcom/zhijian/composestreamingmarkdown/core/InlineEmbeddedContent$Math;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/InlineEmbeddedContent$Math;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/InlineEmbeddedContent$Math;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDelimiter ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;
+	public final fun getExpressionSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun getLatex ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/InlineKind : java/lang/Enum {
+	public static final field Code Lcom/zhijian/composestreamingmarkdown/core/InlineKind;
+	public static final field HardBreak Lcom/zhijian/composestreamingmarkdown/core/InlineKind;
+	public static final field Math Lcom/zhijian/composestreamingmarkdown/core/InlineKind;
+	public static final field SoftBreak Lcom/zhijian/composestreamingmarkdown/core/InlineKind;
+	public static final field Text Lcom/zhijian/composestreamingmarkdown/core/InlineKind;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/InlineKind;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/InlineKind;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/InlineStyleSet {
+	public fun <init> ()V
+	public fun <init> (ZZZZLcom/zhijian/composestreamingmarkdown/core/MarkdownLink;)V
+	public synthetic fun <init> (ZZZZLcom/zhijian/composestreamingmarkdown/core/MarkdownLink;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Z
+	public final fun component2 ()Z
+	public final fun component3 ()Z
+	public final fun component4 ()Z
+	public final fun component5 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownLink;
+	public final fun copy (ZZZZLcom/zhijian/composestreamingmarkdown/core/MarkdownLink;)Lcom/zhijian/composestreamingmarkdown/core/InlineStyleSet;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/InlineStyleSet;ZZZZLcom/zhijian/composestreamingmarkdown/core/MarkdownLink;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/InlineStyleSet;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getLink ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownLink;
+	public fun hashCode ()I
+	public final fun isCode ()Z
+	public final fun isEmphasis ()Z
+	public final fun isStrikethrough ()Z
+	public final fun isStrong ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class com/zhijian/composestreamingmarkdown/core/InlineTextBlock : com/zhijian/composestreamingmarkdown/core/MarkdownBlock {
+	public abstract fun getContent ()Lcom/zhijian/composestreamingmarkdown/core/InlineContent;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/InlineTextBlock$DefaultImpls {
+	public static fun getChildBlocks (Lcom/zhijian/composestreamingmarkdown/core/InlineTextBlock;)Lkotlinx/collections/immutable/PersistentList;
+	public static fun getSemanticText (Lcom/zhijian/composestreamingmarkdown/core/InlineTextBlock;)Ljava/lang/String;
+	public static fun getSupportsBlockEnter (Lcom/zhijian/composestreamingmarkdown/core/InlineTextBlock;)Z
+	public static fun withChildBlocks (Lcom/zhijian/composestreamingmarkdown/core/InlineTextBlock;Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/ListBlock : com/zhijian/composestreamingmarkdown/core/MarkdownBlock {
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/MarkdownListKind;ILkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/MarkdownListKind;ILkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownListKind;
+	public final fun component4 ()I
+	public final fun component5 ()Lkotlinx/collections/immutable/PersistentList;
+	public final fun component6 ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public final fun component7 ()J
+	public final fun copy-YJjfUaM (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/MarkdownListKind;ILkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;J)Lcom/zhijian/composestreamingmarkdown/core/ListBlock;
+	public static synthetic fun copy-YJjfUaM$default (Lcom/zhijian/composestreamingmarkdown/core/ListBlock;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/MarkdownListKind;ILkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/ListBlock;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public fun getConfidence ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public fun getContentVersion ()J
+	public fun getId-SkuQhNY ()Ljava/lang/String;
+	public final fun getItems ()Lkotlinx/collections/immutable/PersistentList;
+	public final fun getListKind ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownListKind;
+	public fun getRenderedText ()Ljava/lang/String;
+	public fun getSemanticText ()Ljava/lang/String;
+	public fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun getStartNumber ()I
+	public fun getSupportsBlockEnter ()Z
+	public fun getSupportsRangeReveal ()Z
+	public fun getType-wu9sCy4 ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+	public fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/ListBlock;
+	public synthetic fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/ListBlock;
+	public synthetic fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/ListItemBlock : com/zhijian/composestreamingmarkdown/core/MarkdownBlock {
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/TaskListState;Lkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/TaskListState;Lkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Lcom/zhijian/composestreamingmarkdown/core/TaskListState;
+	public final fun component5 ()Lkotlinx/collections/immutable/PersistentList;
+	public final fun component6 ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public final fun component7 ()J
+	public final fun copy-YJjfUaM (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/TaskListState;Lkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;J)Lcom/zhijian/composestreamingmarkdown/core/ListItemBlock;
+	public static synthetic fun copy-YJjfUaM$default (Lcom/zhijian/composestreamingmarkdown/core/ListItemBlock;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/TaskListState;Lkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/ListItemBlock;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public fun getConfidence ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public fun getContentVersion ()J
+	public fun getId-SkuQhNY ()Ljava/lang/String;
+	public fun getRenderedText ()Ljava/lang/String;
+	public fun getSemanticText ()Ljava/lang/String;
+	public final fun getSourceMarker ()Ljava/lang/String;
+	public fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getSupportsBlockEnter ()Z
+	public fun getSupportsRangeReveal ()Z
+	public final fun getTaskState ()Lcom/zhijian/composestreamingmarkdown/core/TaskListState;
+	public fun getType-wu9sCy4 ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+	public fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/ListItemBlock;
+	public synthetic fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/ListItemBlock;
+	public synthetic fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+}
+
+public abstract interface class com/zhijian/composestreamingmarkdown/core/MarkdownBlock {
+	public fun getChildBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public abstract fun getConfidence ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public abstract fun getContentVersion ()J
+	public abstract fun getId-SkuQhNY ()Ljava/lang/String;
+	public abstract fun getRenderedText ()Ljava/lang/String;
+	public fun getSemanticText ()Ljava/lang/String;
+	public abstract fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getSupportsBlockEnter ()Z
+	public abstract fun getSupportsRangeReveal ()Z
+	public abstract fun getType-wu9sCy4 ()Ljava/lang/String;
+	public fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public abstract fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownBlock$DefaultImpls {
+	public static fun getChildBlocks (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;)Lkotlinx/collections/immutable/PersistentList;
+	public static fun getSemanticText (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;)Ljava/lang/String;
+	public static fun getSupportsBlockEnter (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;)Z
+	public static fun withChildBlocks (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownBlockType {
+	public static final field Companion Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlockType$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlockType;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownBlockType$Companion {
+	public final fun getBlockQuote-wu9sCy4 ()Ljava/lang/String;
+	public final fun getCodeBlock-wu9sCy4 ()Ljava/lang/String;
+	public final fun getHeading-wu9sCy4 ()Ljava/lang/String;
+	public final fun getImage-wu9sCy4 ()Ljava/lang/String;
+	public final fun getList-wu9sCy4 ()Ljava/lang/String;
+	public final fun getListItem-wu9sCy4 ()Ljava/lang/String;
+	public final fun getMath-wu9sCy4 ()Ljava/lang/String;
+	public final fun getParagraph-wu9sCy4 ()Ljava/lang/String;
+	public final fun getTable-wu9sCy4 ()Ljava/lang/String;
+	public final fun getTableCell-wu9sCy4 ()Ljava/lang/String;
+	public final fun getTableRow-wu9sCy4 ()Ljava/lang/String;
+	public final fun getThematicBreak-wu9sCy4 ()Ljava/lang/String;
+	public final fun getUnsupported-wu9sCy4 ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownDocument {
+	public static final field Companion Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument$Companion;
+	public fun <init> (Lkotlinx/collections/immutable/PersistentList;I)V
+	public final fun allBlocks ()Lkotlin/sequences/Sequence;
+	public final fun component1 ()Lkotlinx/collections/immutable/PersistentList;
+	public final fun component2 ()I
+	public final fun copy (Lkotlinx/collections/immutable/PersistentList;I)Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Lkotlinx/collections/immutable/PersistentList;IILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public final fun getSourceLength ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownDocument$Companion {
+	public final fun getEmpty ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;
+	public final fun of (Ljava/lang/Iterable;I)Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;
+}
+
+public abstract interface class com/zhijian/composestreamingmarkdown/core/MarkdownDocumentParser {
+	public abstract fun parse (Ljava/lang/String;JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownDocumentSafetyStats {
+	public fun <init> (IIIILjava/lang/String;)V
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun component4 ()I
+	public final fun component5 ()Ljava/lang/String;
+	public final fun copy (IIIILjava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocumentSafetyStats;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocumentSafetyStats;IIIILjava/lang/String;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocumentSafetyStats;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBlockCount ()I
+	public final fun getImageCount ()I
+	public final fun getInlineNodeCount ()I
+	public final fun getMaximumDepth ()I
+	public final fun getStructuralFingerprint ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownDocumentState {
+	public static final field Companion Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocumentState$Companion;
+	public fun <init> (Ljava/lang/String;JJLjava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Lcom/zhijian/composestreamingmarkdown/core/DocumentDiff;Lcom/zhijian/composestreamingmarkdown/core/MotionPlan;Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure;)V
+	public synthetic fun <init> (Ljava/lang/String;JJLjava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Lcom/zhijian/composestreamingmarkdown/core/DocumentDiff;Lcom/zhijian/composestreamingmarkdown/core/MotionPlan;Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()J
+	public final fun component3 ()J
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;
+	public final fun component6 ()Lcom/zhijian/composestreamingmarkdown/core/DocumentDiff;
+	public final fun component7 ()Lcom/zhijian/composestreamingmarkdown/core/MotionPlan;
+	public final fun component8 ()Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;
+	public final fun component9 ()Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure;
+	public final fun copy (Ljava/lang/String;JJLjava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Lcom/zhijian/composestreamingmarkdown/core/DocumentDiff;Lcom/zhijian/composestreamingmarkdown/core/MotionPlan;Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocumentState;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocumentState;Ljava/lang/String;JJLjava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Lcom/zhijian/composestreamingmarkdown/core/DocumentDiff;Lcom/zhijian/composestreamingmarkdown/core/MotionPlan;Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocumentState;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDiff ()Lcom/zhijian/composestreamingmarkdown/core/DocumentDiff;
+	public final fun getDocument ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;
+	public final fun getDocumentRevision ()J
+	public final fun getFailure ()Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure;
+	public final fun getMotionPlan ()Lcom/zhijian/composestreamingmarkdown/core/MotionPlan;
+	public final fun getPhase ()Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;
+	public final fun getRevision ()J
+	public final fun getSessionId ()Ljava/lang/String;
+	public final fun getSource ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownDocumentState$Companion {
+	public final fun initial (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocumentState;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownImage {
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownImage;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MarkdownImage;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownImage;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAltText ()Ljava/lang/String;
+	public final fun getDestination ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownInline {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/InlineKind;Lcom/zhijian/composestreamingmarkdown/core/InlineStyleSet;Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/InlineEmbeddedContent;)V
+	public synthetic fun <init> (Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/InlineKind;Lcom/zhijian/composestreamingmarkdown/core/InlineStyleSet;Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/InlineEmbeddedContent;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Lcom/zhijian/composestreamingmarkdown/core/InlineKind;
+	public final fun component5 ()Lcom/zhijian/composestreamingmarkdown/core/InlineStyleSet;
+	public final fun component6 ()Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;
+	public final fun component7 ()Ljava/lang/String;
+	public final fun component8 ()Lcom/zhijian/composestreamingmarkdown/core/InlineEmbeddedContent;
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/InlineKind;Lcom/zhijian/composestreamingmarkdown/core/InlineStyleSet;Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/InlineEmbeddedContent;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownInline;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MarkdownInline;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/InlineKind;Lcom/zhijian/composestreamingmarkdown/core/InlineStyleSet;Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/InlineEmbeddedContent;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownInline;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEmbeddedContent ()Lcom/zhijian/composestreamingmarkdown/core/InlineEmbeddedContent;
+	public final fun getKind ()Lcom/zhijian/composestreamingmarkdown/core/InlineKind;
+	public final fun getRenderedRange ()Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;
+	public final fun getSemanticRange ()Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;
+	public final fun getSemanticText ()Ljava/lang/String;
+	public final fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun getStyles ()Lcom/zhijian/composestreamingmarkdown/core/InlineStyleSet;
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownLimitKind : java/lang/Enum {
+	public static final field BlockCount Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public static final field CodeBlockUtf16Units Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public static final field ContainerDepth Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public static final field ImageCount Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public static final field InlineNodeCount Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public static final field LineUtf16Units Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public static final field LinkDestinationUtf16Units Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public static final field SourceUtf16Units Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownLink {
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownLink;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MarkdownLink;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownLink;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDestination ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownListKind : java/lang/Enum {
+	public static final field Ordered Lcom/zhijian/composestreamingmarkdown/core/MarkdownListKind;
+	public static final field Unordered Lcom/zhijian/composestreamingmarkdown/core/MarkdownListKind;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownListKind;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/MarkdownListKind;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter : java/lang/Enum {
+	public static final field Brackets Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;
+	public static final field DollarBlock Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;
+	public static final field DollarInline Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;
+	public static final field Parentheses Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownMathDisplayMode : java/lang/Enum {
+	public static final field Block Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDisplayMode;
+	public static final field Inline Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDisplayMode;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDisplayMode;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDisplayMode;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownMathSyntax : java/lang/Enum {
+	public static final field Disabled Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathSyntax;
+	public static final field LlmCompatible Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathSyntax;
+	public static final field SwiftCompatible Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathSyntax;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathSyntax;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathSyntax;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownModelKt {
+	public static final fun depthFirst (Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;)Lkotlin/sequences/Sequence;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownParseFeatures {
+	public fun <init> ()V
+	public fun <init> (ZZLcom/zhijian/composestreamingmarkdown/core/MarkdownMathSyntax;)V
+	public synthetic fun <init> (ZZLcom/zhijian/composestreamingmarkdown/core/MarkdownMathSyntax;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Z
+	public final fun component2 ()Z
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathSyntax;
+	public final fun copy (ZZLcom/zhijian/composestreamingmarkdown/core/MarkdownMathSyntax;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseFeatures;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseFeatures;ZZLcom/zhijian/composestreamingmarkdown/core/MarkdownMathSyntax;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseFeatures;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBlockImages ()Z
+	public final fun getMath ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathSyntax;
+	public final fun getTables ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownParseFinalization : java/lang/Enum {
+	public static final field Cancel Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseFinalization;
+	public static final field Complete Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseFinalization;
+	public static final field None Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseFinalization;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseFinalization;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseFinalization;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownParseLimits {
+	public fun <init> ()V
+	public fun <init> (IIII)V
+	public synthetic fun <init> (IIIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun component4 ()I
+	public final fun copy (IIII)Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseLimits;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseLimits;IIIIILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseLimits;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getMaxMathExpressionLength ()I
+	public final fun getMaxMathExpressions ()I
+	public final fun getMaxTableCells ()I
+	public final fun getMaxTableColumns ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownParseRequest {
+	public fun <init> (Ljava/lang/String;JLjava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation;Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseFinalization;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;)V
+	public synthetic fun <init> (Ljava/lang/String;JLjava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation;Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseFinalization;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()J
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation;
+	public final fun component5 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseFinalization;
+	public final fun component6 ()Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;
+	public final fun copy (Ljava/lang/String;JLjava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation;Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseFinalization;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseRequest;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseRequest;Ljava/lang/String;JLjava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation;Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseFinalization;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseRequest;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFinalization ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseFinalization;
+	public final fun getMutation ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation;
+	public final fun getRevision ()J
+	public final fun getSafetyPolicy ()Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;
+	public final fun getSessionId ()Ljava/lang/String;
+	public final fun getShouldCanonicalizeTail ()Z
+	public final fun getSource ()Ljava/lang/String;
+	public fun hashCode ()I
+	public final fun isComplete ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class com/zhijian/composestreamingmarkdown/core/MarkdownParserFactory {
+	public abstract fun createSession ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserSession;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory : java/lang/Enum {
+	public static final field InvalidInput Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;
+	public static final field InvalidRange Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;
+	public static final field InvalidState Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;
+	public static final field ParserImplementation Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownParserKt {
+	public static final fun asParserFactory (Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocumentParser;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFactory;
+}
+
+public abstract interface class com/zhijian/composestreamingmarkdown/core/MarkdownParserSession : java/lang/AutoCloseable {
+	public fun close ()V
+	public abstract fun parse (Lcom/zhijian/composestreamingmarkdown/core/MarkdownParseRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownParserSession$DefaultImpls {
+	public static fun close (Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserSession;)V
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownPlainTextSerializer {
+	public static final field INSTANCE Lcom/zhijian/composestreamingmarkdown/core/MarkdownPlainTextSerializer;
+	public final fun serialize (Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;)Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownSafetyKt {
+	public static final fun classifyParserFailure (Ljava/lang/Throwable;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;
+	public static final fun enforceMarkdownDocumentSafety (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;
+	public static final fun firstSafetyViolation (Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownSafetyViolation;
+	public static final fun inspectMarkdownSourceSafety (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownSafetyViolation;
+	public static final fun markdownSafetyFallbackDocument (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/MarkdownSafetyViolation;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;
+	public static final fun safetyStats (Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocument;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocumentSafetyStats;
+	public static final fun sizeBucket (I)I
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownSafetyViolation {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;IILcom/zhijian/composestreamingmarkdown/core/SourceRange;)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun component4 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;IILcom/zhijian/composestreamingmarkdown/core/SourceRange;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownSafetyViolation;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MarkdownSafetyViolation;Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;IILcom/zhijian/composestreamingmarkdown/core/SourceRange;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownSafetyViolation;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getActual ()I
+	public final fun getKind ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public final fun getLimit ()I
+	public final fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class com/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation {
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation$Append : com/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/SourceRange;)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/SourceRange;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation$Append;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation$Append;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation$Append;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation$Initial : com/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation {
+	public static final field INSTANCE Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation$Initial;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation$Reparse : com/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation {
+	public static final field INSTANCE Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation$Reparse;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation$Replace : com/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation {
+	public static final field INSTANCE Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation$Replace;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownStabilityEventKind : java/lang/Enum {
+	public static final field InputRejected Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilityEventKind;
+	public static final field ParserFailed Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilityEventKind;
+	public static final field ReadableFallback Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilityEventKind;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilityEventKind;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilityEventKind;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownStabilitySignal {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilityEventKind;JLcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;IIIILjava/lang/String;)V
+	public synthetic fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilityEventKind;JLcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;IIIILjava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilityEventKind;
+	public final fun component10 ()Ljava/lang/String;
+	public final fun component2 ()J
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;
+	public final fun component4 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public final fun component5 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;
+	public final fun component6 ()I
+	public final fun component7 ()I
+	public final fun component8 ()I
+	public final fun component9 ()I
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilityEventKind;JLcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;IIIILjava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilitySignal;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilitySignal;Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilityEventKind;JLcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;IIIILjava/lang/String;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilitySignal;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBlockCountBucket ()I
+	public final fun getEvent ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilityEventKind;
+	public final fun getInlineNodeCountBucket ()I
+	public final fun getLimitKind ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public final fun getMaximumDepthBucket ()I
+	public final fun getParserFailureCategory ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;
+	public final fun getPhase ()Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;
+	public final fun getRevision ()J
+	public final fun getSourceLengthBucket ()I
+	public final fun getStructuralFingerprint ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownTableAlignment : java/lang/Enum {
+	public static final field Center Lcom/zhijian/composestreamingmarkdown/core/MarkdownTableAlignment;
+	public static final field Left Lcom/zhijian/composestreamingmarkdown/core/MarkdownTableAlignment;
+	public static final field Right Lcom/zhijian/composestreamingmarkdown/core/MarkdownTableAlignment;
+	public static final field Unspecified Lcom/zhijian/composestreamingmarkdown/core/MarkdownTableAlignment;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownTableAlignment;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/MarkdownTableAlignment;
+}
+
+public abstract interface class com/zhijian/composestreamingmarkdown/core/MarkdownUpdate {
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownUpdate$Append : com/zhijian/composestreamingmarkdown/core/MarkdownUpdate {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownUpdate$Append;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MarkdownUpdate$Append;Ljava/lang/String;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownUpdate$Append;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownUpdate$Cancel : com/zhijian/composestreamingmarkdown/core/MarkdownUpdate {
+	public static final field INSTANCE Lcom/zhijian/composestreamingmarkdown/core/MarkdownUpdate$Cancel;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownUpdate$Complete : com/zhijian/composestreamingmarkdown/core/MarkdownUpdate {
+	public static final field INSTANCE Lcom/zhijian/composestreamingmarkdown/core/MarkdownUpdate$Complete;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownUpdate$ReplaceSnapshot : com/zhijian/composestreamingmarkdown/core/MarkdownUpdate {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownUpdate$ReplaceSnapshot;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MarkdownUpdate$ReplaceSnapshot;Ljava/lang/String;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownUpdate$ReplaceSnapshot;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MarkdownUpdate$Reset : com/zhijian/composestreamingmarkdown/core/MarkdownUpdate {
+	public static final field INSTANCE Lcom/zhijian/composestreamingmarkdown/core/MarkdownUpdate$Reset;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MathBlock : com/zhijian/composestreamingmarkdown/core/MarkdownBlock {
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;
+	public final fun component6 ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public final fun component7 ()J
+	public final fun copy-YJjfUaM (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;J)Lcom/zhijian/composestreamingmarkdown/core/MathBlock;
+	public static synthetic fun copy-YJjfUaM$default (Lcom/zhijian/composestreamingmarkdown/core/MathBlock;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MathBlock;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public fun getConfidence ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public fun getContentVersion ()J
+	public final fun getDelimiter ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownMathDelimiter;
+	public final fun getExpressionSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getId-SkuQhNY ()Ljava/lang/String;
+	public final fun getLatex ()Ljava/lang/String;
+	public fun getRenderedText ()Ljava/lang/String;
+	public fun getSemanticText ()Ljava/lang/String;
+	public fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getSupportsBlockEnter ()Z
+	public fun getSupportsRangeReveal ()Z
+	public fun getType-wu9sCy4 ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+	public fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public synthetic fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MathBlock;
+}
+
+public abstract interface class com/zhijian/composestreamingmarkdown/core/MotionIntent {
+	public abstract fun getBlockId-SkuQhNY ()Ljava/lang/String;
+	public abstract fun getContentVersion ()J
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MotionIntent$BlockEnter : com/zhijian/composestreamingmarkdown/core/MotionIntent {
+	public synthetic fun <init> (Ljava/lang/String;JLcom/zhijian/composestreamingmarkdown/core/RenderedRange;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()J
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;
+	public final fun copy-WTBL9_A (Ljava/lang/String;JLcom/zhijian/composestreamingmarkdown/core/RenderedRange;)Lcom/zhijian/composestreamingmarkdown/core/MotionIntent$BlockEnter;
+	public static synthetic fun copy-WTBL9_A$default (Lcom/zhijian/composestreamingmarkdown/core/MotionIntent$BlockEnter;Ljava/lang/String;JLcom/zhijian/composestreamingmarkdown/core/RenderedRange;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MotionIntent$BlockEnter;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getBlockId-SkuQhNY ()Ljava/lang/String;
+	public fun getContentVersion ()J
+	public final fun getRenderedRange ()Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MotionIntent$StructureSettle : com/zhijian/composestreamingmarkdown/core/MotionIntent {
+	public synthetic fun <init> (Ljava/lang/String;JLcom/zhijian/composestreamingmarkdown/core/ReplacementReason;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()J
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;
+	public final fun copy-WTBL9_A (Ljava/lang/String;JLcom/zhijian/composestreamingmarkdown/core/ReplacementReason;)Lcom/zhijian/composestreamingmarkdown/core/MotionIntent$StructureSettle;
+	public static synthetic fun copy-WTBL9_A$default (Lcom/zhijian/composestreamingmarkdown/core/MotionIntent$StructureSettle;Ljava/lang/String;JLcom/zhijian/composestreamingmarkdown/core/ReplacementReason;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MotionIntent$StructureSettle;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getBlockId-SkuQhNY ()Ljava/lang/String;
+	public fun getContentVersion ()J
+	public final fun getReason ()Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MotionIntent$TextAppend : com/zhijian/composestreamingmarkdown/core/MotionIntent {
+	public synthetic fun <init> (Ljava/lang/String;JLjava/util/List;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()J
+	public final fun component3 ()Ljava/util/List;
+	public final fun copy-WTBL9_A (Ljava/lang/String;JLjava/util/List;)Lcom/zhijian/composestreamingmarkdown/core/MotionIntent$TextAppend;
+	public static synthetic fun copy-WTBL9_A$default (Lcom/zhijian/composestreamingmarkdown/core/MotionIntent$TextAppend;Ljava/lang/String;JLjava/util/List;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MotionIntent$TextAppend;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getBlockId-SkuQhNY ()Ljava/lang/String;
+	public fun getContentVersion ()J
+	public final fun getSegments ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MotionPlan {
+	public static final field Companion Lcom/zhijian/composestreamingmarkdown/core/MotionPlan$Companion;
+	public fun <init> (JLjava/util/List;)V
+	public final fun component1 ()J
+	public final fun component2 ()Ljava/util/List;
+	public final fun copy (JLjava/util/List;)Lcom/zhijian/composestreamingmarkdown/core/MotionPlan;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MotionPlan;JLjava/util/List;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MotionPlan;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getIntents ()Ljava/util/List;
+	public final fun getRevision ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MotionPlan$Companion {
+	public final fun empty (J)Lcom/zhijian/composestreamingmarkdown/core/MotionPlan;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MotionPlanner {
+	public fun <init> ()V
+	public fun <init> (Ljava/util/Locale;)V
+	public synthetic fun <init> (Ljava/util/Locale;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun plan (JLcom/zhijian/composestreamingmarkdown/core/DocumentDiff;Lcom/zhijian/composestreamingmarkdown/core/MotionPlanningContext;)Lcom/zhijian/composestreamingmarkdown/core/MotionPlan;
+	public static synthetic fun plan$default (Lcom/zhijian/composestreamingmarkdown/core/MotionPlanner;JLcom/zhijian/composestreamingmarkdown/core/DocumentDiff;Lcom/zhijian/composestreamingmarkdown/core/MotionPlanningContext;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MotionPlan;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/MotionPlanningContext {
+	public fun <init> ()V
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation;Z)V
+	public synthetic fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation;
+	public final fun component2 ()Z
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation;Z)Lcom/zhijian/composestreamingmarkdown/core/MotionPlanningContext;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/MotionPlanningContext;Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation;ZILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/MotionPlanningContext;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getSourceMutation ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownSourceMutation;
+	public fun hashCode ()I
+	public final fun isComplete ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/ParagraphBlock : com/zhijian/composestreamingmarkdown/core/InlineTextBlock {
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/InlineContent;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/InlineContent;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/InlineContent;
+	public final fun component4 ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public final fun component5 ()J
+	public final fun copy-10dMWGo (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/InlineContent;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;J)Lcom/zhijian/composestreamingmarkdown/core/ParagraphBlock;
+	public static synthetic fun copy-10dMWGo$default (Lcom/zhijian/composestreamingmarkdown/core/ParagraphBlock;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/InlineContent;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/ParagraphBlock;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public fun getConfidence ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public fun getContent ()Lcom/zhijian/composestreamingmarkdown/core/InlineContent;
+	public fun getContentVersion ()J
+	public fun getId-SkuQhNY ()Ljava/lang/String;
+	public fun getRenderedText ()Ljava/lang/String;
+	public fun getSemanticText ()Ljava/lang/String;
+	public fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getSupportsBlockEnter ()Z
+	public fun getSupportsRangeReveal ()Z
+	public fun getType-wu9sCy4 ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+	public fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public synthetic fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/ParagraphBlock;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/ParseConfidence : java/lang/Enum {
+	public static final field Canonical Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public static final field SpeculativeTail Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/RenderedRange {
+	public fun <init> (II)V
+	public final fun clippedTo (I)Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun copy (II)Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;IIILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEndExclusive ()I
+	public final fun getLength ()I
+	public final fun getStart ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/ReplacementReason : java/lang/Enum {
+	public static final field BlockMetadataChanged Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;
+	public static final field ContainerStructureChanged Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;
+	public static final field DifferentType Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;
+	public static final field NonPrefixText Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;
+	public static final field PrefixStructureChanged Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;
+	public static final field Shortened Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/ReplacementReason;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/RevealSegment {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;II)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;II)Lcom/zhijian/composestreamingmarkdown/core/RevealSegment;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/RevealSegment;Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;IIILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/RevealSegment;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getRenderedRange ()Lcom/zhijian/composestreamingmarkdown/core/RenderedRange;
+	public final fun getSequenceIndex ()I
+	public final fun getSequenceSize ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/SourceRange {
+	public fun <init> (II)V
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun copy (II)Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/SourceRange;IIILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEndExclusive ()I
+	public final fun getLength ()I
+	public final fun getStart ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/StreamingInputState {
+	public static final field Companion Lcom/zhijian/composestreamingmarkdown/core/StreamingInputState$Companion;
+	public fun <init> (Ljava/lang/String;JILcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()J
+	public final fun component3 ()I
+	public final fun component4 ()Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;
+	public final fun copy (Ljava/lang/String;JILcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;)Lcom/zhijian/composestreamingmarkdown/core/StreamingInputState;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/StreamingInputState;Ljava/lang/String;JILcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/StreamingInputState;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getPhase ()Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;
+	public final fun getRevision ()J
+	public final fun getSessionId ()Ljava/lang/String;
+	public final fun getSourceLength ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/StreamingInputState$Companion {
+	public final fun initial (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/StreamingInputState;
+}
+
+public abstract interface class com/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure {
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure$LimitExceeded : com/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;II)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;II)Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure$LimitExceeded;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure$LimitExceeded;Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;IIILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure$LimitExceeded;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getActual ()I
+	public final fun getKind ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownLimitKind;
+	public final fun getLimit ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure$ParserFailed : com/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;Ljava/lang/Throwable;)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;
+	public final fun component2 ()Ljava/lang/Throwable;
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;Ljava/lang/Throwable;)Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure$ParserFailed;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure$ParserFailed;Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;Ljava/lang/Throwable;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownFailure$ParserFailed;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCategory ()Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFailureCategory;
+	public final fun getCause ()Ljava/lang/Throwable;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy {
+	public fun <init> ()V
+	public fun <init> (IIIIIIII)V
+	public synthetic fun <init> (IIIIIIIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun component4 ()I
+	public final fun component5 ()I
+	public final fun component6 ()I
+	public final fun component7 ()I
+	public final fun component8 ()I
+	public final fun copy (IIIIIIII)Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;IIIIIIIIILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getMaxBlocks ()I
+	public final fun getMaxCodeBlockUtf16Units ()I
+	public final fun getMaxContainerDepth ()I
+	public final fun getMaxImages ()I
+	public final fun getMaxInlineNodes ()I
+	public final fun getMaxLineUtf16Units ()I
+	public final fun getMaxLinkDestinationUtf16Units ()I
+	public final fun getMaxSourceUtf16Units ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/StreamingMarkdownSession : java/lang/AutoCloseable {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocumentParser;Lkotlinx/coroutines/CoroutineScope;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSessionConfig;Lkotlinx/coroutines/CoroutineDispatcher;Lcom/zhijian/composestreamingmarkdown/core/DocumentDiffer;Lcom/zhijian/composestreamingmarkdown/core/MotionPlanner;Lkotlin/jvm/functions/Function0;Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnostics;)V
+	public synthetic fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownDocumentParser;Lkotlinx/coroutines/CoroutineScope;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSessionConfig;Lkotlinx/coroutines/CoroutineDispatcher;Lcom/zhijian/composestreamingmarkdown/core/DocumentDiffer;Lcom/zhijian/composestreamingmarkdown/core/MotionPlanner;Lkotlin/jvm/functions/Function0;Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnostics;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFactory;Lkotlinx/coroutines/CoroutineScope;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSessionConfig;Lkotlinx/coroutines/CoroutineDispatcher;Lcom/zhijian/composestreamingmarkdown/core/DocumentDiffer;Lcom/zhijian/composestreamingmarkdown/core/MotionPlanner;Lkotlin/jvm/functions/Function0;Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnostics;)V
+	public synthetic fun <init> (Lcom/zhijian/composestreamingmarkdown/core/MarkdownParserFactory;Lkotlinx/coroutines/CoroutineScope;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSessionConfig;Lkotlinx/coroutines/CoroutineDispatcher;Lcom/zhijian/composestreamingmarkdown/core/DocumentDiffer;Lcom/zhijian/composestreamingmarkdown/core/MotionPlanner;Lkotlin/jvm/functions/Function0;Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnostics;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun awaitRendered (JLjava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static synthetic fun awaitRendered$default (Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSession;JLjava/lang/String;Lkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+	public final fun awaitTerminal (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static synthetic fun awaitTerminal$default (Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSession;Ljava/lang/String;Lkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+	public fun close ()V
+	public final fun getInputState ()Lkotlinx/coroutines/flow/StateFlow;
+	public final fun getMetrics ()Lkotlinx/coroutines/flow/StateFlow;
+	public final fun getState ()Lkotlinx/coroutines/flow/StateFlow;
+	public final fun submit (Lcom/zhijian/composestreamingmarkdown/core/MarkdownUpdate;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/StreamingMarkdownSessionConfig {
+	public fun <init> ()V
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;)V
+	public synthetic fun <init> (Lcom/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;)Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSessionConfig;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSessionConfig;Lcom/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy;Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;ILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSessionConfig;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getPresentationCadence ()Lcom/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy;
+	public final fun getSafetyPolicy ()Lcom/zhijian/composestreamingmarkdown/core/StreamingMarkdownSafetyPolicy;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class com/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy {
+	public abstract fun intervalMillis (I)J
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy$Adaptive : com/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy {
+	public fun <init> ()V
+	public fun <init> (JJI)V
+	public synthetic fun <init> (JJIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()J
+	public final fun component2 ()J
+	public final fun component3 ()I
+	public final fun copy (JJI)Lcom/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy$Adaptive;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy$Adaptive;JJIILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy$Adaptive;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getNormalIntervalMillis ()J
+	public final fun getPressureIntervalMillis ()J
+	public final fun getPressureSourceLength ()I
+	public fun hashCode ()I
+	public fun intervalMillis (I)J
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy$Fixed : com/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy {
+	public fun <init> (J)V
+	public final fun component1 ()J
+	public final fun copy (J)Lcom/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy$Fixed;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy$Fixed;JILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/StreamingPresentationCadencePolicy$Fixed;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getIntervalMillis ()J
+	public fun hashCode ()I
+	public fun intervalMillis (I)J
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnosticSample {
+	public fun <init> (Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionWorkStage;JJ)V
+	public final fun component1 ()Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionWorkStage;
+	public final fun component2 ()J
+	public final fun component3 ()J
+	public final fun copy (Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionWorkStage;JJ)Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnosticSample;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnosticSample;Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionWorkStage;JJILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnosticSample;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDurationNanos ()J
+	public final fun getRevision ()J
+	public final fun getStage ()Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionWorkStage;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class com/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnostics {
+	public fun onStabilitySignal (Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilitySignal;)V
+	public fun onStageFinished (Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnosticSample;)V
+	public fun onStageStarted (Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionWorkStage;J)V
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnostics$DefaultImpls {
+	public static fun onStabilitySignal (Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnostics;Lcom/zhijian/composestreamingmarkdown/core/MarkdownStabilitySignal;)V
+	public static fun onStageFinished (Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnostics;Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnosticSample;)V
+	public static fun onStageStarted (Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionDiagnostics;Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionWorkStage;J)V
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/StreamingSessionMetrics {
+	public fun <init> ()V
+	public fun <init> (JJJJJJJJJ)V
+	public synthetic fun <init> (JJJJJJJJJILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()J
+	public final fun component2 ()J
+	public final fun component3 ()J
+	public final fun component4 ()J
+	public final fun component5 ()J
+	public final fun component6 ()J
+	public final fun component7 ()J
+	public final fun component8 ()J
+	public final fun component9 ()J
+	public final fun copy (JJJJJJJJJ)Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionMetrics;
+	public static synthetic fun copy$default (Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionMetrics;JJJJJJJJJILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionMetrics;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCancelledParses ()J
+	public final fun getCoalescedBeforeStart ()J
+	public final fun getCompletedParses ()J
+	public final fun getDiscardedParseResults ()J
+	public final fun getFailedParses ()J
+	public final fun getMaximumWaitingRequests ()I
+	public final fun getRejectedUpdates ()J
+	public final fun getSourceSnapshots ()J
+	public final fun getStartedParses ()J
+	public final fun getSubmittedParseRequests ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/StreamingSessionPhase : java/lang/Enum {
+	public static final field Cancelled Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;
+	public static final field Completed Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;
+	public static final field Completing Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;
+	public static final field Failed Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;
+	public static final field Idle Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;
+	public static final field Streaming Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionPhase;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/StreamingSessionWorkStage : java/lang/Enum {
+	public static final field Diff Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionWorkStage;
+	public static final field Parse Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionWorkStage;
+	public static final field SourceUpdate Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionWorkStage;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionWorkStage;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/StreamingSessionWorkStage;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/TableBlock : com/zhijian/composestreamingmarkdown/core/MarkdownBlock {
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lkotlinx/collections/immutable/PersistentList;Lkotlinx/collections/immutable/PersistentList;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lkotlinx/collections/immutable/PersistentList;Lkotlinx/collections/immutable/PersistentList;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component3 ()Lkotlinx/collections/immutable/PersistentList;
+	public final fun component4 ()Lkotlinx/collections/immutable/PersistentList;
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6 ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public final fun component7 ()J
+	public final fun copy-YJjfUaM (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lkotlinx/collections/immutable/PersistentList;Lkotlinx/collections/immutable/PersistentList;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;J)Lcom/zhijian/composestreamingmarkdown/core/TableBlock;
+	public static synthetic fun copy-YJjfUaM$default (Lcom/zhijian/composestreamingmarkdown/core/TableBlock;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lkotlinx/collections/immutable/PersistentList;Lkotlinx/collections/immutable/PersistentList;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/TableBlock;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAlignments ()Lkotlinx/collections/immutable/PersistentList;
+	public final fun getCellCount ()I
+	public fun getChildBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public final fun getColumnCount ()I
+	public fun getConfidence ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public fun getContentVersion ()J
+	public fun getId-SkuQhNY ()Ljava/lang/String;
+	public fun getRenderedText ()Ljava/lang/String;
+	public final fun getRows ()Lkotlinx/collections/immutable/PersistentList;
+	public fun getSemanticText ()Ljava/lang/String;
+	public final fun getSourceMarkdown ()Ljava/lang/String;
+	public fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getSupportsBlockEnter ()Z
+	public fun getSupportsRangeReveal ()Z
+	public fun getType-wu9sCy4 ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+	public synthetic fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/TableBlock;
+	public synthetic fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/TableBlock;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/TableCellBlock : com/zhijian/composestreamingmarkdown/core/InlineTextBlock {
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/InlineContent;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/InlineContent;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/InlineContent;
+	public final fun component4 ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public final fun component5 ()J
+	public final fun copy-10dMWGo (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/InlineContent;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;J)Lcom/zhijian/composestreamingmarkdown/core/TableCellBlock;
+	public static synthetic fun copy-10dMWGo$default (Lcom/zhijian/composestreamingmarkdown/core/TableCellBlock;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/InlineContent;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/TableCellBlock;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public fun getConfidence ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public fun getContent ()Lcom/zhijian/composestreamingmarkdown/core/InlineContent;
+	public fun getContentVersion ()J
+	public fun getId-SkuQhNY ()Ljava/lang/String;
+	public fun getRenderedText ()Ljava/lang/String;
+	public fun getSemanticText ()Ljava/lang/String;
+	public fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getSupportsBlockEnter ()Z
+	public fun getSupportsRangeReveal ()Z
+	public fun getType-wu9sCy4 ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+	public fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public synthetic fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/TableCellBlock;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/TableRowBlock : com/zhijian/composestreamingmarkdown/core/MarkdownBlock {
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;ZLkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;ZLkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component3 ()Z
+	public final fun component4 ()Lkotlinx/collections/immutable/PersistentList;
+	public final fun component5 ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public final fun component6 ()J
+	public final fun copy-UVxuDI0 (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;ZLkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;J)Lcom/zhijian/composestreamingmarkdown/core/TableRowBlock;
+	public static synthetic fun copy-UVxuDI0$default (Lcom/zhijian/composestreamingmarkdown/core/TableRowBlock;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;ZLkotlinx/collections/immutable/PersistentList;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/TableRowBlock;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCells ()Lkotlinx/collections/immutable/PersistentList;
+	public fun getChildBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public fun getConfidence ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public fun getContentVersion ()J
+	public fun getId-SkuQhNY ()Ljava/lang/String;
+	public fun getRenderedText ()Ljava/lang/String;
+	public fun getSemanticText ()Ljava/lang/String;
+	public fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getSupportsBlockEnter ()Z
+	public fun getSupportsRangeReveal ()Z
+	public fun getType-wu9sCy4 ()Ljava/lang/String;
+	public fun hashCode ()I
+	public final fun isHeader ()Z
+	public fun toString ()Ljava/lang/String;
+	public synthetic fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/TableRowBlock;
+	public synthetic fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/TableRowBlock;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/TaskListState : java/lang/Enum {
+	public static final field Checked Lcom/zhijian/composestreamingmarkdown/core/TaskListState;
+	public static final field NotTask Lcom/zhijian/composestreamingmarkdown/core/TaskListState;
+	public static final field Unchecked Lcom/zhijian/composestreamingmarkdown/core/TaskListState;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/zhijian/composestreamingmarkdown/core/TaskListState;
+	public static fun values ()[Lcom/zhijian/composestreamingmarkdown/core/TaskListState;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/ThematicBreakBlock : com/zhijian/composestreamingmarkdown/core/MarkdownBlock {
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component3 ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public final fun component4 ()J
+	public final fun copy-c7-BfBE (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;J)Lcom/zhijian/composestreamingmarkdown/core/ThematicBreakBlock;
+	public static synthetic fun copy-c7-BfBE$default (Lcom/zhijian/composestreamingmarkdown/core/ThematicBreakBlock;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/ThematicBreakBlock;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public fun getConfidence ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public fun getContentVersion ()J
+	public fun getId-SkuQhNY ()Ljava/lang/String;
+	public fun getRenderedText ()Ljava/lang/String;
+	public fun getSemanticText ()Ljava/lang/String;
+	public fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getSupportsBlockEnter ()Z
+	public fun getSupportsRangeReveal ()Z
+	public fun getType-wu9sCy4 ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+	public fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public synthetic fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/ThematicBreakBlock;
+}
+
+public final class com/zhijian/composestreamingmarkdown/core/UnsupportedBlock : com/zhijian/composestreamingmarkdown/core/MarkdownBlock {
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-SkuQhNY ()Ljava/lang/String;
+	public final fun component2 ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public final fun component6 ()J
+	public final fun copy-UVxuDI0 (Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;J)Lcom/zhijian/composestreamingmarkdown/core/UnsupportedBlock;
+	public static synthetic fun copy-UVxuDI0$default (Lcom/zhijian/composestreamingmarkdown/core/UnsupportedBlock;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/SourceRange;Ljava/lang/String;Ljava/lang/String;Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;JILjava/lang/Object;)Lcom/zhijian/composestreamingmarkdown/core/UnsupportedBlock;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildBlocks ()Lkotlinx/collections/immutable/PersistentList;
+	public fun getConfidence ()Lcom/zhijian/composestreamingmarkdown/core/ParseConfidence;
+	public fun getContentVersion ()J
+	public final fun getFallbackText ()Ljava/lang/String;
+	public fun getId-SkuQhNY ()Ljava/lang/String;
+	public fun getRenderedText ()Ljava/lang/String;
+	public fun getSemanticText ()Ljava/lang/String;
+	public fun getSourceRange ()Lcom/zhijian/composestreamingmarkdown/core/SourceRange;
+	public fun getSupportsBlockEnter ()Z
+	public fun getSupportsRangeReveal ()Z
+	public final fun getSyntaxName ()Ljava/lang/String;
+	public fun getType-wu9sCy4 ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+	public fun withChildBlocks (Lkotlinx/collections/immutable/PersistentList;)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public synthetic fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/MarkdownBlock;
+	public fun withContentVersion (J)Lcom/zhijian/composestreamingmarkdown/core/UnsupportedBlock;
+}
+

@@ -1,0 +1,73 @@
+name: Migration stage gate
+description: Define and manually accept one migration stage.
+title: "[STAGE GATE] "
+labels:
+  - migration
+  - type:stage-gate
+body:
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Stage
+      options:
+        - S0 — Governance and build baseline
+        - S1 — High-risk technical validation
+        - S2 — Core architecture
+        - S3 — Phase-one end-to-end capability
+        - S4 — Hardening and acceptance
+        - S5 — Rolling capability expansion
+    validations:
+      required: true
+  - type: textarea
+    id: objective
+    attributes:
+      label: Stage objective
+      description: Describe the outcome this stage must establish.
+    validations:
+      required: true
+  - type: textarea
+    id: entry
+    attributes:
+      label: Entry criteria
+      placeholder: |
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: exit
+    attributes:
+      label: Exit criteria
+      description: Every item must be independently verifiable before human acceptance.
+      placeholder: |
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: children
+    attributes:
+      label: Planned child issues
+      description: Link native sub-issues. Detail only this stage and the next stage.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Required evidence
+      description: List reports, ADRs, PRs, checks, and the expected stage closeout path.
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Known risks and allowed deviations
+    validations:
+      required: true
+  - type: checkboxes
+    id: approval
+    attributes:
+      label: Gate policy
+      options:
+        - label: This gate will remain open until every child issue is Done and the closeout report is merged.
+          required: true
+        - label: Only the project owner may complete acceptance by commenting `Stage Sx accepted` and closing this issue.
+          required: true

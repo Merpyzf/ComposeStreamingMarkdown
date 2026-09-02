@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-20-structure-tail",
+  "sourceSha256": "a211c991cf28fc92842df4a2d0a3c1be2e81033a2ea06b5c7171128875f11ec7",
+  "tags": ["Gfm", "StructureRewrite", "Table", "Fence", "LooseList", "Code"],
+  "validity": "Valid",
+  "origin": "CuratedBootstrap"
+}

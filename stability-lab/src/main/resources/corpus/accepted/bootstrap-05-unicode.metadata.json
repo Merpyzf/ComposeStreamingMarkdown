@@ -1,0 +1,7 @@
+{
+  "id": "bootstrap-05-unicode",
+  "sourceSha256": "1d94d26717c984e022c98e35a37592fd762c0eb94812429940e8b35257a14b63",
+  "tags": ["CommonMark", "Unicode", "Cjk", "Combining", "Emoji"],
+  "validity": "Valid",
+  "origin": "CuratedBootstrap"
+}

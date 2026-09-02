@@ -1,0 +1,103 @@
+name: Migration task
+description: Define one atomic, verifiable migration deliverable.
+title: "[TASK] "
+labels:
+  - migration
+  - type:task
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One issue should normally produce one reviewable pull request. GitHub Project is the only source for live status.
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Stage
+      options:
+        - S0 — Governance and build baseline
+        - S1 — High-risk technical validation
+        - S2 — Core architecture
+        - S3 — Phase-one end-to-end capability
+        - S4 — Hardening and acceptance
+        - S5 — Rolling capability expansion
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: State one observable outcome, not a list of implementation steps.
+      placeholder: The task is complete when...
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Explain why this work is needed and link the parent Stage Gate.
+    validations:
+      required: true
+  - type: textarea
+    id: swift_reference
+    attributes:
+      label: Swift behavior reference
+      description: Link relevant Swift files, tests, fixtures, or state that this task has no Swift parity impact.
+    validations:
+      required: true
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Deliverables
+      description: List concrete code, documentation, test, or report outputs.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Use independently verifiable criteria.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: Out of scope
+      description: Name adjacent work that must not be included.
+    validations:
+      required: true
+  - type: input
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Link blocking issues, or enter None.
+      placeholder: "None or #123"
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification plan
+      description: List tests, checks, devices, screenshots, or benchmarks required before Verification.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Expected evidence
+      description: State which PR, report, metric, or artifact will prove completion.
+    validations:
+      required: true
+  - type: checkboxes
+    id: readiness
+    attributes:
+      label: Ready checklist
+      options:
+        - label: The scope and acceptance criteria are decision complete.
+          required: true
+        - label: Dependencies are linked and currently satisfied, or the issue will remain Backlog.
+          required: true
+        - label: This issue does not duplicate live status in a repository document.
+          required: true
