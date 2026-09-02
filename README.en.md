@@ -114,16 +114,47 @@ Unsupported or unsafe content falls back to readable text where possible.
 
 ## Installation
 
-ComposeStreamingMarkdown has not been published to Maven Central or JitPack yet. Stable dependency coordinates will be added here with the first public release.
+ComposeStreamingMarkdown is published through JitPack. Add the repository to `settings.gradle.kts`:
 
-The current source requires:
+```kotlin
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven(url = "https://jitpack.io")
+    }
+}
+```
+
+Add the Compose renderer and one parser to your application module:
+
+```kotlin
+dependencies {
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-compose:0.1.0")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-parser-jetbrains:0.1.0")
+}
+```
+
+Image loading, math rendering, and the commonmark-java parser are optional:
+
+```kotlin
+dependencies {
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-image-coil:0.1.0")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-math-katex:0.1.0")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-parser-commonmark:0.1.0")
+}
+```
+
+`markdown-core` and `markdown-parser-extensions` are brought in transitively and usually do not need to be declared directly.
+
+The current release requires:
 
 - Android `minSdk 26`
 - Android `compileSdk 37`
 - JDK 21 to build
 - A consumer toolchain that can read Java 17 bytecode
 
-Clone the repository to build the Sample app:
+You can also clone the repository to build the Sample app:
 
 ```bash
 git clone https://github.com/Merpyzf/ComposeStreamingMarkdown.git

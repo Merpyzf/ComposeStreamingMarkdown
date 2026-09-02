@@ -112,16 +112,47 @@
 
 ## 安装
 
-ComposeStreamingMarkdown 尚未发布到 Maven Central 或 JitPack。首个公开版本发布后，这里会补充稳定的依赖坐标。
+ComposeStreamingMarkdown 通过 JitPack 发布。先在 `settings.gradle.kts` 中添加仓库：
 
-当前源码要求：
+```kotlin
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven(url = "https://jitpack.io")
+    }
+}
+```
+
+然后在应用模块中添加 Compose 渲染器和一个解析器：
+
+```kotlin
+dependencies {
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-compose:0.1.0")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-parser-jetbrains:0.1.0")
+}
+```
+
+图片、数学公式和 commonmark-java 解析器可以按需添加：
+
+```kotlin
+dependencies {
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-image-coil:0.1.0")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-math-katex:0.1.0")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-parser-commonmark:0.1.0")
+}
+```
+
+`markdown-core` 和 `markdown-parser-extensions` 会通过上述模块传递引入，通常不需要单独声明。
+
+当前版本要求：
 
 - Android `minSdk 26`
 - Android `compileSdk 37`
 - JDK 21 构建环境
 - 消费端能够读取 Java 17 字节码
 
-可以先克隆仓库并构建 Sample：
+也可以克隆仓库并构建 Sample：
 
 ```bash
 git clone https://github.com/Merpyzf/ComposeStreamingMarkdown.git
