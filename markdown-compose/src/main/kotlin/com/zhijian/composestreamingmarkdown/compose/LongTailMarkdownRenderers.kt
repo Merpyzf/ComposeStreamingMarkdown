@@ -18,6 +18,7 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -240,12 +241,13 @@ internal val DefaultImageRenderer: MarkdownBlockRenderer = { context ->
     val allowed = resources.imagePolicy.allows(block.image.destination)
     val loader = resources.imageLoader
     if (!allowed || loader == null) {
-        BasicText(
-            text = block.semanticText,
+        ImageFallbackContent(
+            altText = block.image.altText,
+            destination = block.image.destination,
             modifier = context.modifier
                 .fillMaxWidth()
                 .revealBlockEnterAlpha(block.id, context.revealLedger, context.frameClock),
-            style = context.textStyle,
+            textStyle = context.textStyle,
         )
     } else {
         BoxWithConstraints(
@@ -524,22 +526,42 @@ internal val DefaultImageRenderer: MarkdownBlockRenderer = { context ->
                             },
                         )
                     }
-                    BasicText(
-                        text = block.semanticText,
-                        modifier = Modifier
-                            .padding(16.dp)
-                            .graphicsLayer {
-                                alpha = if (hasCommittedSuccess) {
-                                    context.motionRuntime.visualAlpha(
-                                        animatedAlpha = 1f - imageAlpha.value,
-                                        settledAlpha = 0f,
-                                    )
-                                } else {
-                                    1f
-                                }
-                            },
-                        style = context.textStyle,
-                    )
+                    if (loadState is MarkdownImageLoadState.Error) {
+                        ImageFallbackContent(
+                            altText = block.image.altText,
+                            destination = block.image.destination,
+                            modifier = Modifier
+                                .padding(16.dp)
+                                .graphicsLayer {
+                                    alpha = if (hasCommittedSuccess) {
+                                        context.motionRuntime.visualAlpha(
+                                            animatedAlpha = 1f - imageAlpha.value,
+                                            settledAlpha = 0f,
+                                        )
+                                    } else {
+                                        1f
+                                    }
+                                },
+                            textStyle = context.textStyle,
+                        )
+                    } else {
+                        BasicText(
+                            text = block.semanticText,
+                            modifier = Modifier
+                                .padding(16.dp)
+                                .graphicsLayer {
+                                    alpha = if (hasCommittedSuccess) {
+                                        context.motionRuntime.visualAlpha(
+                                            animatedAlpha = 1f - imageAlpha.value,
+                                            settledAlpha = 0f,
+                                        )
+                                    } else {
+                                        1f
+                                    }
+                                },
+                            style = context.textStyle,
+                        )
+                    }
                 }
                 if (loadState is MarkdownImageLoadState.Error && canLoadResources) {
                     BasicText(
@@ -559,6 +581,26 @@ internal val DefaultImageRenderer: MarkdownBlockRenderer = { context ->
                     )
                 }
             }
+        }
+    }
+}
+
+internal fun imageFallbackText(altText: String, destination: String): String =
+    if (altText.isBlank()) destination else "$altText\n$destination"
+
+@Composable
+private fun ImageFallbackContent(
+    altText: String,
+    destination: String,
+    modifier: Modifier,
+    textStyle: androidx.compose.ui.text.TextStyle,
+) {
+    SelectionContainer(modifier = modifier) {
+        Column {
+            if (altText.isNotBlank()) {
+                BasicText(text = altText, style = textStyle)
+            }
+            BasicText(text = destination, style = textStyle)
         }
     }
 }

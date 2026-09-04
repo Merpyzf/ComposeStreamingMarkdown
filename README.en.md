@@ -130,8 +130,8 @@ Add the Compose renderer and one parser to your application module:
 
 ```kotlin
 dependencies {
-    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-compose:0.1.0")
-    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-parser-jetbrains:0.1.0")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-compose:0.1.1")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-parser-jetbrains:0.1.1")
 }
 ```
 
@@ -139,9 +139,9 @@ Image loading, math rendering, and the commonmark-java parser are optional:
 
 ```kotlin
 dependencies {
-    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-image-coil:0.1.0")
-    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-math-katex:0.1.0")
-    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-parser-commonmark:0.1.0")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-image-coil:0.1.1")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-math-katex:0.1.1")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-parser-commonmark:0.1.1")
 }
 ```
 
@@ -243,7 +243,7 @@ The public API of `markdown-core` does not expose third-party ASTs, Android text
 
 ## Known limitations
 
-- Remote images are disabled by default and require a host-provided HTTPS allowlist and loader.
+- Remote images are disabled by default. Hosts may choose an HTTPS host allowlist or explicitly allow HTTP/HTTPS images from any valid host and provide a private loader; both policies are revalidated for the initial request and every redirect.
 - KaTeX runs only from packaged APK assets and does not use a CDN.
 - JetBrains and commonmark parsers never switch automatically within a Session.
 - Very long single paragraphs and large tables can be expensive to lay out and draw.

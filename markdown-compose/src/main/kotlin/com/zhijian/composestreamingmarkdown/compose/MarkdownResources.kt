@@ -18,6 +18,22 @@ sealed interface MarkdownImagePolicy {
         override fun allows(destination: String): Boolean = false
     }
 
+    /**
+     * Allows remote images from any valid HTTP or HTTPS host.
+     *
+     * This deliberately rejects local and opaque URI schemes. Integrations must still apply this
+     * policy to every redirected request; `createMarkdownPrivateImageLoader` in the optional
+     * `markdown-image-coil` module does so automatically.
+     */
+    data object HttpAndHttps : MarkdownImagePolicy {
+        override fun allows(destination: String): Boolean = runCatching {
+            val uri = URI(destination)
+            (uri.scheme.equals("https", ignoreCase = true) ||
+                uri.scheme.equals("http", ignoreCase = true)) &&
+                !uri.host.isNullOrBlank()
+        }.getOrDefault(false)
+    }
+
     @Immutable
     data class HttpsAllowlist(val hosts: Set<String>) : MarkdownImagePolicy {
         init {

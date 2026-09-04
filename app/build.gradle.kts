@@ -53,9 +53,9 @@ android {
 
 configurations.configureEach {
     resolutionStrategy.force(
-        "org.jetbrains.kotlin:kotlin-stdlib:2.2.10",
-        "org.jetbrains.kotlin:kotlin-stdlib-jdk7:2.2.10",
-        "org.jetbrains.kotlin:kotlin-stdlib-jdk8:2.2.10",
+        "org.jetbrains.kotlin:kotlin-stdlib:2.3.21",
+        "org.jetbrains.kotlin:kotlin-stdlib-jdk7:2.3.21",
+        "org.jetbrains.kotlin:kotlin-stdlib-jdk8:2.3.21",
     )
 }
 

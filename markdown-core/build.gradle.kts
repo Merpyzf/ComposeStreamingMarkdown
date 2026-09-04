@@ -25,13 +25,3 @@ dependencies {
 tasks.test {
     useJUnit()
 }
-
-tasks.register("checkKotlinAbi") {
-    group = "verification"
-    description = "Checks the public ABI baseline captured from HEAD 198cd5943b172de."
-    dependsOn("checkLegacyAbi")
-}
-
-tasks.named("check") {
-    dependsOn("checkKotlinAbi")
-}

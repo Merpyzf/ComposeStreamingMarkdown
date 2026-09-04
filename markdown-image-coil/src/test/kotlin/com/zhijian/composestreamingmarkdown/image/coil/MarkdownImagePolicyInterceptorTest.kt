@@ -35,6 +35,21 @@ class MarkdownImagePolicyInterceptorTest {
         }
         assertEquals(0, redirectedChain.proceedCount)
     }
+
+    @Test
+    fun `http and https policy revalidates redirected remote requests`() {
+        val remotePolicy = MarkdownImagePolicy.HttpAndHttps
+        val httpChain = FakeChain("http://images.example.com/image.png")
+        val httpsRedirectChain = FakeChain("https://cdn.example.net/image.png")
+
+        assertEquals(200, MarkdownImagePolicyInterceptor(remotePolicy).intercept(httpChain).code)
+        assertEquals(
+            200,
+            MarkdownImagePolicyInterceptor(remotePolicy).intercept(httpsRedirectChain).code,
+        )
+        assertEquals(1, httpChain.proceedCount)
+        assertEquals(1, httpsRedirectChain.proceedCount)
+    }
 }
 
 private class FakeChain(destination: String) : Interceptor.Chain {

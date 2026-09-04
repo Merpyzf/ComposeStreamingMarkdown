@@ -48,7 +48,7 @@ SwiftStreamingMarkdown 是当前迁移工作的行为基准和测试样本来源
 - 已建立纯 Kotlin `:markdown-core`、Android Compose `:markdown-compose` 与示例 `:app`；
 - 包名与 namespace 为 `com.zhijian.composestreamingmarkdown`；
 - `minSdk = 26`，`targetSdk = 36`，`compileSdk = 37`；
-- 当前使用 AGP 9.3.2、Kotlin 2.2.10、Compose BOM 2026.08.00 / Foundation 1.12.0；
+- 当前使用 AGP 9.3.2、Kotlin 2.3.21、Compose BOM 2026.08.00 / Foundation 1.12.0；
 - `:markdown-core` 已承载流式输入、不可变文档、diff、语义动效意图、latest-only 解析调度和可配置呈现节拍；
 - `:markdown-compose` 已承载 `RevealLedger`、Legacy/Exact Mask/TextView/DynamicLayout 可替换渐显后端、Block 注册表和宿主可复用的自动跟随状态机；
 - `:app` 是正式基建的聊天场景示例，旧 `:app/poc` 只保留为历史行为证据；
@@ -467,7 +467,7 @@ DynamicLayout 对未做像素对齐的 TextStyle 必须明确报不支持，不�
 ### 已验证的长尾渲染边界（2026-08-29）
 
 - 表格、块级图片和数学公式必须先进入 `markdown-core` 的不可变类型化模型；Coil、WebView、Bitmap、KaTeX 和第三方 AST 不得泄漏到核心边界。
-- 图片加载默认关闭。启用远程图片时必须使用显式 HTTPS host allowlist；仓库提供的私有 Coil loader 会对初始请求和每次重定向复核策略，宿主注入的 loader 必须承担同样责任。
+- 图片加载默认关闭。启用远程图片时必须显式选择 HTTPS host allowlist，或选择允许任意有效主机 HTTP/HTTPS 地址的 `HttpAndHttps` 策略；仓库提供的私有 Coil loader 会对初始请求和每次重定向复核策略，宿主注入的 loader 必须承担同样责任。任何策略均不得放行 `file:`、`content:`、`data:`、`javascript:`、无主机或非法 URL。
 - 图片全屏查看、导航、缩放、保存和分享由宿主实现，库不得新增内置查看器或泄漏 Bitmap、Painter、Coil 和导航类型。图片区域只在用户点击时派发包含 BlockId、contentVersion、MarkdownImage 与 Loading/Ready/Error 的宿主事件；失败重试是独立操作，不得与查看回调合并。
 - 数学扫描必须保留 UTF-16 source/layout/semantic 三套范围，跳过 code、转义定界符和链接目标；未闭合、非法或超限公式继续以原始 LaTeX 可读展示。
 - KaTeX 只能从 APK 内 `WebViewAssetLoader` 资源运行，不得使用 CDN、JavaScript bridge、file/content URL 或外部网络；WebView 池最多两个，artifact cache 最多 128 项或 16MiB。

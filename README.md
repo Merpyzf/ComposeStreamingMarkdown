@@ -128,8 +128,8 @@ dependencyResolutionManagement {
 
 ```kotlin
 dependencies {
-    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-compose:0.1.0")
-    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-parser-jetbrains:0.1.0")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-compose:0.1.1")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-parser-jetbrains:0.1.1")
 }
 ```
 
@@ -137,9 +137,9 @@ dependencies {
 
 ```kotlin
 dependencies {
-    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-image-coil:0.1.0")
-    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-math-katex:0.1.0")
-    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-parser-commonmark:0.1.0")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-image-coil:0.1.1")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-math-katex:0.1.1")
+    implementation("com.github.Merpyzf.ComposeStreamingMarkdown:markdown-parser-commonmark:0.1.1")
 }
 ```
 
@@ -241,7 +241,7 @@ StreamingMarkdownDocument(
 
 ## 已知限制
 
-- 远程图片默认关闭，需要宿主提供 HTTPS 域名白名单和加载器。
+- 远程图片默认关闭。宿主可以选择 HTTPS 域名白名单，或显式启用任意有效主机的 HTTP/HTTPS 图片，并提供私有加载器；两种策略都会在首次请求和每次重定向时重新校验地址。
 - KaTeX 只从 APK 内资源运行，不使用 CDN。
 - JetBrains 与 commonmark 解析器不会在同一个 Session 中自动切换。
 - 超长单段落和大型表格可能带来明显的排版与绘制开销。

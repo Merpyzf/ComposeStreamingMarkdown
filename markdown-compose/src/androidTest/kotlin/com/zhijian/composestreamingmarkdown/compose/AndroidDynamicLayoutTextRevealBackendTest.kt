@@ -186,7 +186,7 @@ class AndroidDynamicLayoutTextRevealBackendTest {
     fun staticPixelsMatchComposeVisualReference() {
         val time = AtomicLong(600)
         val text = "Compose visual baseline 中文 👋🏽 e\u0301\nSecond line and punctuation."
-        val state = dynamicTransition(dynamicInitialState(), text, revision = 1)
+        val state = mutableStateOf(dynamicTransition(dynamicInitialState(), text, revision = 1))
         val ledger = RevealLedger()
         val backend = mutableStateOf<TextRevealBackend>(DrawPhaseTextRevealBackend)
         val observer = DynamicVisualObserver()
@@ -200,7 +200,7 @@ class AndroidDynamicLayoutTextRevealBackendTest {
                     .testTag(DYNAMIC_VISUAL_TAG),
             ) {
                 StreamingMarkdownDocument(
-                    state = state,
+                    state = state.value,
                     revealLedger = ledger,
                     revealBackend = backend.value,
                     timeSource = RevealTimeSource(time::get),
@@ -213,7 +213,10 @@ class AndroidDynamicLayoutTextRevealBackendTest {
         composeRule.mainClock.advanceTimeByFrame()
         val composeReference = composeRule.onNodeWithTag(DYNAMIC_VISUAL_TAG).captureToImage()
 
-        composeRule.runOnIdle { backend.value = AndroidDynamicLayoutTextRevealBackend }
+        composeRule.runOnIdle {
+            state.value = state.value.copy(sessionId = "dynamic-layout-visual-candidate")
+            backend.value = AndroidDynamicLayoutTextRevealBackend
+        }
         composeRule.mainClock.advanceTimeByFrame()
         composeRule.mainClock.advanceTimeByFrame()
         val dynamic = composeRule.onNodeWithTag(DYNAMIC_VISUAL_TAG).captureToImage()

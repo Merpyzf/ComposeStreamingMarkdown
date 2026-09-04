@@ -26,6 +26,18 @@ import org.junit.Test
 
 class LongTailRenderingTest {
     @Test
+    fun `image failure text keeps both alt text and original URL`() {
+        assertEquals(
+            "diagram\nhttps://images.example.com/diagram.png",
+            imageFallbackText("diagram", "https://images.example.com/diagram.png"),
+        )
+        assertEquals(
+            "https://images.example.com/diagram.png",
+            imageFallbackText("", "https://images.example.com/diagram.png"),
+        )
+    }
+
+    @Test
     fun `inline formula annotation preserves one layout unit and full semantics`() {
         val math = MarkdownInline(
             sourceRange = SourceRange(0, 5),
@@ -504,6 +516,22 @@ class LongTailRenderingTest {
         assertFalse(policy.allows("https://other.example.com/image.png"))
         assertFalse(policy.allows("file:///tmp/image.png"))
         assertFalse(policy.allows("data:image/png;base64,AAAA"))
+    }
+
+    @Test
+    fun `http and https image policy permits remote hosts and rejects unsafe schemes`() {
+        val policy = MarkdownImagePolicy.HttpAndHttps
+
+        assertTrue(policy.allows("https://images.example.com/image.png"))
+        assertTrue(policy.allows("http://127.0.0.1:8080/image.png"))
+        assertTrue(policy.allows("HTTPS://IMAGES.EXAMPLE.COM/image.png"))
+        assertFalse(policy.allows("https:///missing-host.png"))
+        assertFalse(policy.allows("file:///tmp/image.png"))
+        assertFalse(policy.allows("content://media/external/images/1"))
+        assertFalse(policy.allows("data:image/png;base64,AAAA"))
+        assertFalse(policy.allows("javascript:alert(1)"))
+        assertFalse(policy.allows("//images.example.com/image.png"))
+        assertFalse(policy.allows("not a uri"))
     }
 
     @Test
